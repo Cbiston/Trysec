@@ -1,0 +1,10 @@
+{
+  "program": "deriv",
+  "authorization_status": "confirmed_from_bounty_scope",
+  "scope_source": "HackerOne Deriv program scope page screenshot supplied by user, showing *.deriv.com as In scope",
+  "scope_reviewed_on": "2026-11-13",
+  "in_scope": [
+    "*.deriv.com"
+  ],
+  "out_of_scope": []
+}

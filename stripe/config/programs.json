@@ -1,0 +1,15 @@
+{
+  "default": "stripe",
+  "programs": {
+    "stripe": {
+      "workspace": ".",
+      "authorization_status": "authorized_sandbox",
+      "request_header": {"X-Bug-Bounty": "biston_c_k"}
+    },
+    "deriv": {
+      "workspace": "programs/deriv",
+      "authorization_status": "pending_scope_review",
+      "request_header": {"X-HackerOne-Research": "biston_c_k"}
+    }
+  }
+}

@@ -1,0 +1,25 @@
+.env
+.env.*
+!.env.example
+secrets/
+*.key
+*.pem
+imports/**/bash_history*
+evidence/raw/
+experiments/**/responses/
+experiments/**/post-state/*.raw
+# Private laboratory state; never publish.
+backups/
+candidate-state/
+evidence/
+experiments/
+imports/
+reconstruction/
+state/
+harness/account-session/evidence/
+node_modules/
+__pycache__/
+notes/research-log.md
+
+# Local virtual environment
+.venv/

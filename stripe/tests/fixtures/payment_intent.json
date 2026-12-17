@@ -1,0 +1,8 @@
+{
+  "id": "pi_fixture_200",
+  "object": "payment_intent",
+  "amount": 1000,
+  "currency": "usd",
+  "status": "succeeded",
+  "client_secret": "pi_fixture_200_secret_FABRICATED"
+}

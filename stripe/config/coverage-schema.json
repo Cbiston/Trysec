@@ -1,0 +1,276 @@
+{
+  "schema": "research-coverage/1",
+  "statuses": [
+    "UNTESTED",
+    "PARTIAL",
+    "TESTED",
+    "DEFERRED",
+    "NOT_APPLICABLE"
+  ],
+  "gap_statuses": [
+    "OPEN",
+    "CLOSED",
+    "DEFERRED"
+  ],
+  "dimensions": {
+    "operations": [
+      "read",
+      "list",
+      "create",
+      "update",
+      "delete",
+      "lifecycle/action",
+      "token issuance",
+      "token consumption"
+    ],
+    "principals": [
+      "P",
+      "P_AS_D",
+      "U",
+      "D",
+      "C",
+      "C_TO_D",
+      "D_TO_D",
+      "P_TO_D",
+      "R"
+    ],
+    "mechanisms": [
+      "API key",
+      "Stripe-Account delegated context",
+      "client secret",
+      "ephemeral credential",
+      "AccountSession",
+      "Account Link",
+      "other capability/token context"
+    ],
+    "relationships": [
+      "owner",
+      "destination/recipient",
+      "platform",
+      "delegated platform",
+      "sibling connected account",
+      "unrelated account",
+      "N/A"
+    ]
+  },
+  "surfaces": [
+    {
+      "id": "accounts",
+      "title": "Accounts and account-scoped resources",
+      "description": "Account roots, capabilities, and account-level authorization boundaries.",
+      "targets": [
+        "account_root_retrieval",
+        "connected_account_listing",
+        "account_capabilities"
+      ]
+    },
+    {
+      "id": "balance",
+      "title": "Balance",
+      "description": "Connected-account balance visibility and account context.",
+      "targets": [
+        "balance_retrieval"
+      ]
+    },
+    {
+      "id": "balance_transactions",
+      "title": "Balance Transactions",
+      "description": "Balance transaction visibility and nested/account relationships.",
+      "targets": [
+        "balance_transaction_retrieval",
+        "balance_transaction_listing"
+      ]
+    },
+    {
+      "id": "payouts",
+      "title": "Payouts",
+      "description": "Payout visibility and financial lifecycle actions.",
+      "targets": [
+        "payout_retrieval",
+        "payout_listing",
+        "payout_lifecycle"
+      ]
+    },
+    {
+      "id": "account_sessions",
+      "title": "Account Sessions and embedded Connect",
+      "description": "AccountSession audience binding and component capability boundaries.",
+      "targets": [
+        "account_session_audience_binding",
+        "account_session_component_permission",
+        "account_session_component_lifecycle"
+      ]
+    },
+    {
+      "id": "account_links",
+      "title": "Account Links",
+      "description": "Account Link creation and browser/onboarding capability boundaries.",
+      "targets": [
+        "account_link_creation_principal",
+        "account_link_browser_binding",
+        "account_link_single_use_expiry"
+      ]
+    },
+    {
+      "id": "persons",
+      "title": "Persons",
+      "description": "Person resources nested under connected accounts.",
+      "targets": [
+        "person_retrieval",
+        "person_listing",
+        "person_mutation"
+      ]
+    },
+    {
+      "id": "external_accounts",
+      "title": "External Accounts",
+      "description": "Bank account and card resources nested under connected accounts.",
+      "targets": [
+        "external_account_retrieval",
+        "external_account_listing",
+        "external_account_mutation"
+      ]
+    },
+    {
+      "id": "transfers",
+      "title": "Transfers",
+      "description": "Transfer relationships and financial state transitions.",
+      "targets": [
+        "transfer_retrieval",
+        "transfer_listing",
+        "transfer_lifecycle"
+      ]
+    },
+    {
+      "id": "payment_intents",
+      "title": "PaymentIntents",
+      "description": "PaymentIntent authorization contexts and lifecycle actions.",
+      "targets": [
+        "payment_intent_namespace",
+        "payment_intent_lifecycle"
+      ]
+    },
+    {
+      "id": "charges",
+      "title": "Charges",
+      "description": "Charge visibility and nested payment relationships.",
+      "targets": [
+        "charge_namespace",
+        "charge_lifecycle"
+      ]
+    },
+    {
+      "id": "application_fees",
+      "title": "Application Fees",
+      "description": "Application fee ownership and platform/connected-account relationships.",
+      "targets": [
+        "application_fee_retrieval",
+        "application_fee_refund"
+      ]
+    },
+    {
+      "id": "refunds",
+      "title": "Refunds",
+      "description": "Refund authority and fee-related refund behavior.",
+      "targets": [
+        "refund_retrieval",
+        "refund_lifecycle"
+      ]
+    },
+    {
+      "id": "disputes",
+      "title": "Disputes",
+      "description": "Dispute visibility, evidence, and lifecycle authority.",
+      "targets": [
+        "dispute_retrieval",
+        "dispute_evidence",
+        "dispute_lifecycle"
+      ]
+    },
+    {
+      "id": "events",
+      "title": "Events",
+      "description": "Event visibility, list/search behavior, and principal boundaries.",
+      "targets": [
+        "event_retrieval",
+        "event_listing"
+      ]
+    },
+    {
+      "id": "setup_intents",
+      "title": "SetupIntents and client-secret boundaries",
+      "description": "SetupIntent object access and client-secret/token contexts.",
+      "targets": [
+        "setup_intent_namespace",
+        "setup_intent_client_secret"
+      ]
+    },
+    {
+      "id": "checkout",
+      "title": "Checkout",
+      "description": "Checkout sessions and connected-account relationships.",
+      "targets": [
+        "checkout_session_creation",
+        "checkout_session_retrieval"
+      ]
+    },
+    {
+      "id": "billing",
+      "title": "Billing and Subscriptions",
+      "description": "Billing object ownership and lifecycle under Connect contexts.",
+      "targets": [
+        "billing_object_retrieval",
+        "subscription_lifecycle"
+      ]
+    },
+    {
+      "id": "financial_connections",
+      "title": "Financial Connections",
+      "description": "Financial Connections sessions, tokens, and account relationships.",
+      "targets": [
+        "financial_connections_session",
+        "financial_connections_token"
+      ]
+    },
+    {
+      "id": "accounts_v2",
+      "title": "Accounts v2",
+      "description": "Accounts v2 semantics kept separate from v1 account behavior.",
+      "targets": [
+        "accounts_v2_authorization"
+      ]
+    },
+    {
+      "id": "issuing",
+      "title": "Issuing",
+      "description": "Issuing surfaces requiring product-specific setup.",
+      "targets": [
+        "issuing_authorization"
+      ]
+    },
+    {
+      "id": "treasury",
+      "title": "Treasury",
+      "description": "Treasury surfaces requiring product-specific setup.",
+      "targets": [
+        "treasury_authorization"
+      ]
+    },
+    {
+      "id": "terminal",
+      "title": "Terminal",
+      "description": "Terminal surfaces requiring hardware or product setup.",
+      "targets": [
+        "terminal_authorization"
+      ]
+    },
+    {
+      "id": "tax_identity",
+      "title": "Tax and Identity",
+      "description": "Tax and Identity surfaces requiring product-specific setup.",
+      "targets": [
+        "tax_identity_authorization"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "program": "stripe",
+  "authorization_status": "authorized_sandbox",
+  "in_scope": [],
+  "out_of_scope": []
+}

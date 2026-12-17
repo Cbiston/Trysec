@@ -1,0 +1,14 @@
+{
+  "name": "stripe-account-session-observation-harness",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/app.js --bundle --format=esm --outfile=public/app.bundle.js"
+  },
+  "dependencies": {
+    "@stripe/connect-js": "^3.4.6"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0"
+  }
+}

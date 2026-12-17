@@ -1,0 +1,8 @@
+{
+  "error": {
+    "type": "invalid_request_error",
+    "code": "resource_missing",
+    "message": "No such payment_intent: 'pi_fixture_missing'",
+    "param": "id"
+  }
+}

@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AccountSession balances observation</title>
+    <style>
+      #balances { min-height: 480px; width: 100%; }
+      #diagnostics { white-space: pre-wrap; font-family: monospace; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Configured connected account D: balances</h1>
+      <div id="balances"></div>
+      <p id="status">Initializing…</p>
+      <div id="diagnostics" aria-live="polite"></div>
+    </main>
+    <script type="module" src="/app.bundle.js"></script>
+  </body>
+</html>

@@ -1,0 +1,7 @@
+{
+  "schema": "research-agent-policy/1",
+  "mode": "test",
+  "approved_principals": ["P", "C", "D", "U", "R", "P_AS_D"],
+  "approved_operations": [{"method": "GET", "path": "/v1/account"}],
+  "budget": {"max_requests": 13, "timeout_seconds": 30, "min_delay_seconds": 0.1}
+}
