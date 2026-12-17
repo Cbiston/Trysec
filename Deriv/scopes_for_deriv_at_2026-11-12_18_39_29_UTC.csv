@@ -1,0 +1,26 @@
+identifier,asset_type,instruction,eligible_for_bounty,eligible_for_submission,availability_requirement,confidentiality_requirement,integrity_requirement,max_severity,system_tags,created_at,updated_at
+github.com/binary-com,SOURCE_CODE,"",true,true,low,low,low,medium,,2020-01-27 07:08:51 UTC,2021-08-06 06:31:52 UTC
+*.deriv.com,WILDCARD,"",true,true,,,,critical,,2022-05-24 06:02:46 UTC,2023-05-26 12:21:05 UTC
+app.deriv.com,URL,"",true,true,,,,critical,"Cloudflare, HSTS, Google Tag Manager, HTTP/3",2022-05-24 06:10:23 UTC,2022-05-24 06:10:23 UTC
+smarttrader.deriv.com,URL,"",true,true,,,,critical,"MariaDB, Java, HTTP/3, HSTS, Fourthwall:1.0, Cloudflare, Apache Tomcat, Skolengo:1.0",2022-05-25 06:04:50 UTC,2022-05-25 06:04:50 UTC
+cashier.deriv.com,URL,"",true,true,,,,critical,"HSTS, Cloudflare, HTTP/3",2022-05-25 06:05:11 UTC,2022-05-25 06:05:11 UTC
+*.deriv.cloud,WILDCARD,"",true,true,,,,critical,,2022-05-25 06:05:28 UTC,2023-05-15 16:38:49 UTC
+deriv.slack.com,URL,,false,false,,,,critical,,2023-05-25 09:47:31 UTC,2023-05-25 09:47:31 UTC
+tradingview.deriv.com,URL,,false,false,,,,critical,"Cloudflare, HSTS, HTTP/3",2023-05-26 12:09:59 UTC,2023-05-26 12:09:59 UTC
+trade.mql5.com,URL,,false,false,,,,critical,,2023-05-26 12:12:04 UTC,2023-05-26 12:12:04 UTC
+community.deriv.com,URL,,false,false,,,,critical,"Discourse, Ruby on Rails, HSTS, Nginx",2023-05-26 12:12:47 UTC,2023-05-26 12:12:47 UTC
+oauth.deriv.com,URL,,true,true,,,,critical,,2023-05-26 12:15:15 UTC,2023-05-26 12:15:15 UTC
+api.deriv.com,URL,,true,true,high,high,high,critical,"HTTP/3, HSTS, Cloudflare",2023-05-26 12:16:19 UTC,2026-07-21 06:49:57 UTC
+github.com/deriv-com,OTHER,,true,true,,,,critical,,2023-05-26 12:18:15 UTC,2023-05-26 12:18:15 UTC
+derivws.com,URL,"",true,true,,,,critical,Cloudflare,2023-10-30 06:09:21 UTC,2023-10-30 06:09:21 UTC
+*.derivws.com,WILDCARD,"",true,true,,,,critical,,2023-10-30 06:12:49 UTC,2023-10-30 06:12:49 UTC
+secure-dfadmin.deriv.com,URL,,true,true,,,,critical,"Cloudflare, HSTS, HTTP/3",2023-11-17 09:47:03 UTC,2023-11-17 09:47:03 UTC
+ct.deriv.com,URL,,false,true,high,high,high,critical,"Nginx:1.31.3, Node.js, HSTS, Express",2024-07-22 07:08:29 UTC,2024-07-22 07:08:29 UTC
+https://deriv.atlassian.net/servicedesk/customer/user/signup,URL,The asset is not owned by Deriv Ltd,false,false,,,,none,,2024-10-02 12:16:19 UTC,2024-10-02 12:16:19 UTC
+Any 3rd party managed domain,OTHER,"",false,false,none,none,none,none,,2024-10-04 04:13:45 UTC,2024-10-04 04:13:45 UTC
+deriv.ae,URL,"",false,false,not_defined,not_defined,not_defined,none,"Google Tag Manager, HSTS, Webflow, HTTP/3, Cloudflare",2025-05-14 11:13:32 UTC,2025-05-14 11:13:32 UTC
+home.deriv.com,URL,,true,true,high,high,high,critical,"Cloudflare, React, Node.js, Next.js, Linkedin Ads, HSTS, Google Tag Manager, HTTP/3, Webpack",2025-09-25 09:25:33 UTC,2026-07-21 06:50:36 UTC
+deriv.partners,URL,"",false,true,,,,none,"HTTP/3, HSTS, Cloudflare",2025-10-16 13:56:21 UTC,2025-10-16 13:57:13 UTC
+partners.deriv.com,URL,,false,true,none,none,none,none,"HTTP/3, Google Tag Manager, HSTS, Cloudflare",2026-01-05 13:57:30 UTC,2026-01-05 13:57:30 UTC
+core-api.deriv.com,URL,,true,true,high,high,high,critical,"Cloudflare, HTTP/3, HSTS",2026-07-21 06:57:24 UTC,2026-07-21 06:57:24 UTC
+https://api-core.deriv.com,URL,,true,true,,,,critical,,2026-07-21 06:58:05 UTC,2026-07-21 06:58:05 UTC

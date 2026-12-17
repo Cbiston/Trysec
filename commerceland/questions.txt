@@ -1,0 +1,6 @@
+how do hackers probe client side code to find admin endpoints? and api keys?and what things land in NEXT_PUBLIC_?
+
+
+can this ever land in client code? "Backend route handlers, server-only modules, database credentials, and authorization checks stay on the server as long as you keep them out of client bundles"
+
+
